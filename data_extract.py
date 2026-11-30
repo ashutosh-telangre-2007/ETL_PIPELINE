@@ -31,10 +31,10 @@ try:
     df = pd.DataFrame(result,columns=col_names) 
     
     filename = input("\n Enter filename (for storing extracted data) : ")
-    df.to_excel(f"{filename}.xlsx",index=False)
+    df.to_excel(f"data.xlsx",index=False)
     
     conn.close()
     print("\n DATA EXTRACTED SUCCESSFULLY ! ")
-    print(f"\n DATA STORED IN THE FILE {filename}.xlsx .")
+    print(f"\n DATA STORED IN THE FILE data.xlsx .")
 except:
     print(" \nSOMETHING HAPPENED WRONG IN DATA EXTRACTION ! ")
