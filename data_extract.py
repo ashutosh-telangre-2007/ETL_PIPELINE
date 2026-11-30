@@ -16,10 +16,10 @@ try:
     
     cur = conn.cursor()
     
-    table_name = input("Enter the table name : ")
     
     
-    cur.execute(f"Select * from {table_name}")
+    
+    cur.execute(f"Select * from sales_transactions")
     
     # ALL TABLE DATA IS STORED IN THE RESULT
     result = cur.fetchall()
