@@ -30,7 +30,6 @@ try:
     # CREATING A DATA FRAME FROM THE DATA WHICH IS PRESENT IN PYTHON LIST ALONG WITH ITS COLUMN NAME
     df = pd.DataFrame(result,columns=col_names) 
     
-    filename = input("\n Enter filename (for storing extracted data) : ")
     df.to_excel(f"data.xlsx",index=False)
     
     conn.close()
