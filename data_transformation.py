@@ -45,7 +45,8 @@ df['order_status'] = df['order_status'].str.strip()
 df['order_status'] = df['order_status'].str.capitalize()
 
 
+#  B .Handling missing values
 
-
-
+#T1 [Replace missing customer emails with "mot provide label"]
+df['email'] = df['email'].fillna("Missing Email")
 
