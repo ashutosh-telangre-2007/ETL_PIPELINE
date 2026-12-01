@@ -21,6 +21,7 @@ df["email"] = df["email"].str.lower()
 df["email"] = df["email"].str.strip()
 
 #T5 [Converting city names into proper case]
+df['city'] = df['city'].str.strip()
 df["city"] = df["city"].str.capitalize()
 
 #T6 [Standardize state names]
