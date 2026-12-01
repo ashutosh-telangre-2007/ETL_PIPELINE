@@ -33,3 +33,15 @@ count_less_zero = (df['discount']>10).sum()
 print(f"DISCOUNTS GREATER THAN 100  : {count_less_zero}")
 
 
+print("\n4. INCORRECT EMAIL FORMATS ")
+
+
+# Standard email format pattern: text@domain.extension
+email_pattern = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'
+
+# Identify rows that do NOT match the pattern (na=False ignores actual NaN nulls)
+invalid_mask = ~df['email'].str.contains(email_pattern, regex=True, na=False)
+
+print(f"\nINVALID EMAIL COUNT : {invalid_mask.sum()}")
+invalid_email_rows = df[invalid_mask]
+print(invalid_email_rows)
