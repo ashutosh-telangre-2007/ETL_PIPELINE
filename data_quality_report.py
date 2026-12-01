@@ -45,3 +45,15 @@ invalid_mask = ~df['email'].str.contains(email_pattern, regex=True, na=False)
 print(f"\nINVALID EMAIL COUNT : {invalid_mask.sum()}")
 invalid_email_rows = df[invalid_mask]
 print(invalid_email_rows)
+
+
+# Checking whether delivered orders have shipping dates
+
+delivered_orders = df[df['order_status']=="Delivered"]
+missing_shipping_date = delivered_orders[delivered_orders['shipping_date'].isna()]
+print(f"\nMISSING SHIPPING DATE FOR DELIVERED ORDERS COUNT : {len(missing_shipping_date)}")
+
+# CHECKING DUPLICATES 
+
+duplicates_by_id = df[df.duplicated(subset=["customer_id"], keep=False)]
+print(duplicates_by_id)
