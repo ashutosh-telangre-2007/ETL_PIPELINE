@@ -12,4 +12,6 @@ Negative_values = (df.select_dtypes(include='number')<0).sum()
 print(Negative_values)
 
 
-
+print(f"\n2. ZERO QUANTITIES \n")
+Zero_quantities = (df.select_dtypes(include='number')==0).sum()
+print(Zero_quantities)
