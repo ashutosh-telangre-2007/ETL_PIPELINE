@@ -50,3 +50,9 @@ df['order_status'] = df['order_status'].str.capitalize()
 #T1 [Replace missing customer emails with "mot provide label"]
 df['email'] = df['email'].fillna("Missing Email")
 
+# C. Business Logic Transformations
+
+#T1 CALCULATE TOTAL_AMOUNT PROPERLY AND SUBTRACT DISCOUNT FROM THAT
+df['total_amount'] = (df['quantity'] * df['unit_price']) * (1-(df['discount'])/100)
+
+
