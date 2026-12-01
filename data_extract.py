@@ -8,10 +8,10 @@ try:
     
     conn = psycopg2.connect(
         host = "localhost",
-        port = "5432",
+        port = "********",
         database  = "projects",
-        user = "postgres",
-        password = "ash1234"
+        user = "*******",
+        password = "********"
     )
     
     cur = conn.cursor()
