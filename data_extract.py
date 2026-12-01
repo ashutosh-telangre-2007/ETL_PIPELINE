@@ -8,10 +8,10 @@ try:
     
     conn = psycopg2.connect(
         host = "localhost",
-        port = "********",
+        port = "5432",
         database  = "projects",
-        user = "*******",
-        password = "********"
+        user = "******",
+        password = "******"
     )
     
     cur = conn.cursor()
@@ -30,7 +30,7 @@ try:
     # CREATING A DATA FRAME FROM THE DATA WHICH IS PRESENT IN PYTHON LIST ALONG WITH ITS COLUMN NAME
     df = pd.DataFrame(result,columns=col_names) 
     
-    df.to_excel(f"data.xlsx",index=False)
+    df.to_excel(f"raw_data.xlsx",index=False)
     
     conn.close()
     print("\n DATA EXTRACTED SUCCESSFULLY ! ")
