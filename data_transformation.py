@@ -21,7 +21,7 @@ df["email"] = df["email"].str.lower()
 df["email"] = df["email"].str.strip()
 
 #T5 [Converting city names into proper case]
-df["city"] = df["city"].str.lower()
+df["city"] = df["city"].str.capitalize()
 
 #T6 [Standardize state names]
 df['state'] = df["state"].str.strip()
@@ -33,7 +33,7 @@ df['product_name'] = df['product_name'].str.capitalize()
 
 #T8 [Standardize category names]
 df['category'] = df['category'].str.strip()
-df['category'] = df['category'].str.capitalize
+df['category'] = df['category'].str.capitalize()
 
 #T8 [Standardize payment methods]
 df['payment_method'] = df['payment_method'].str.strip()
