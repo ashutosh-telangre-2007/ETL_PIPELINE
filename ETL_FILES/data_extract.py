@@ -10,15 +10,12 @@ try:
         host = "localhost",
         port = "5432",
         database  = "projects",
-        user = "******",
-        password = "******"
+        user = "postgres",
+        password = "ash1234"
     )
     
     cur = conn.cursor()
-    
-    
-    
-    
+
     cur.execute(f"Select * from sales_transactions")
     
     # ALL TABLE DATA IS STORED IN THE RESULT

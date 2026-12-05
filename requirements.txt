@@ -1,0 +1,8 @@
+# FOR TRANSFORMATIONS
+pandas
+numpy
+
+# FOR EXTRACTIONS
+psycopg2
+sqlalchemy
+
